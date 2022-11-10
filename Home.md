@@ -1,4 +1,4 @@
-#Introducing the Pyranometer
+##Introducing the Pyranometer
 
 This device helps to measure the power of the sun – irradiance (W/m2) from the hemisphere – at a given location. It helps you to understand how much solar PV energy can be harvested and what is the best orientation of the panels.
 
