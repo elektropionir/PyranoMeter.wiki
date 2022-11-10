@@ -6,6 +6,6 @@ The Pyranometer uses off-the-shelve hardware components that are easy to find, w
 
 ![](https://elektropionir.rs/wp-content/uploads/2022/08/IMG_20220610_105906565-768x576.jpeg)
 
-The Pyranometer has been made in 2022 by Elektropionir as a demonstration device for use in education and training. In the future, we’ll likely be adding some extra functionality such as logging of the data for longer on-site monitoring or debugging of PV installations.
+The Pyranometer has been made in 2022 by Elektropionir as a demonstration device for use in education and training. In the future, we’ll likely be adding some extra functionality such as **logging of the data for longer on-site monitoring or debugging of PV installations**.
 
 While comparable functionality can be found in commercial devices, the possibility to modify or add functionality to our own needs is unique feature.
